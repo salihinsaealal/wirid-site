@@ -3,71 +3,48 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Test Wirid</title>
-<meta name="description" content="Help test Wirid, a remote tasbih counter for Android, before it opens to everyone on Google Play.">
+<title>Wirid testers: thank you</title>
+<meta name="description" content="Wirid is now on Google Play. What testers need to know.">
 <link rel="icon" href="icon.png">
 <link rel="stylesheet" href="style.css">
 <style>
-  .steps { counter-reset: s; list-style: none; padding: 0; display: flex; flex-direction: column; gap: 12px; }
-  .steps > li { counter-increment: s; display: flex; gap: 14px; align-items: flex-start; background: var(--card); border: 1px solid var(--edge); border-radius: 20px; padding: 16px 18px; }
-  .steps > li::before { content: counter(s); flex: none; width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; color: #04210F; background: var(--emerald); }
-  .steps p { margin: 4px 0 0; }
-  .btn { display: inline-block; margin-top: 10px; padding: 10px 18px; border-radius: 999px; background: var(--emerald); color: #04210F; font-weight: 700; text-decoration: none; }
-  .btn.soon { background: rgba(255,255,255,0.08); color: var(--soft); pointer-events: none; }
   .tag { display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--gold); background: rgba(255,201,60,0.12); padding: 3px 10px; border-radius: 999px; }
 </style>
 </head>
 <body>
 <main>
-  <header><img src="icon.png" alt=""><h1>Help test Wirid</h1></header>
-  <p><span class="tag" id="state">14 days done · in Google's review for public release</span></p>
-  <p class="lead">Wirid is a tasbih counter for Android that works with a small Bluetooth remote: phone in your pocket, screen off. Before it can open to everyone on Google Play, Google needs at least 12 people to test it for 14 days. Thank you for helping!</p>
-  <div class="card gold"><p><strong>Update, 1 December 2026:</strong> we reached 12+ testers for 14 days, and Wirid is now in Google's review for public release (about a week). <strong>Please stay opted in until Wirid is public</strong>, so the test still counts if Google asks for more. New testers are still welcome.</p></div>
-  <nav><a href="#join">How to join</a><a href="#stay">14 days</a><a href="#feedback">Feedback</a><a href="#ms">Bahasa Melayu</a></nav>
+  <header><img src="icon.png" alt=""><h1>Thank you, testers</h1></header>
+  <p><span class="tag" id="state">Now on Google Play</span></p>
+  <p class="lead">Wirid is now public on Google Play in Malaysia. Your testing made that possible. Jazakumullahu khairan!</p>
+  <p><a class="btn" href="https://play.google.com/store/apps/details?id=my.wirid.app">Open Wirid on Google Play</a></p>
+  <nav><a href="#now">What to do now</a><a href="#apk">Old APK</a><a href="#feedback">Feedback</a><a href="#ms">Bahasa Melayu</a></nav>
 
-  <h2>What you need</h2>
+  <h2 id="now">What to do now</h2>
   <ul>
-    <li>An Android phone (Android 13 or newer) with the Google Play Store.</li>
-    <li>A Google account (the one your Play Store uses).</li>
-    <li>A Bluetooth remote is nice but not needed: you can tap the screen or use the phone's volume buttons. <a href="./#remote">Which remote?</a></li>
+    <li><strong>Keep Wirid installed.</strong> Version 1.0.0 arrives as a normal Play update. Please don't uninstall: that deletes your counts.</li>
+    <li><strong>Leaving the test is up to you.</strong> The 14 days are done. If you leave, do it on the Play testing page and keep the app installed.</li>
+    <li><strong>Leave a review if you like.</strong> While you are in the test, Play sends your comments to me privately. If you want to write a public review, leave the test first. Please say what you really think.</li>
+    <li><strong>Share it</strong> with family and friends who would find it useful.</li>
   </ul>
 
-  <h2 id="join">How to join</h2>
-  <ol class="steps">
-    <li><div><strong>Join the testers group</strong> with the Google account your Play Store uses. On the group page, tap <strong>Join group</strong>. Your email stays private to the group owner.
-      <p><a class="btn" id="group" href="https://groups.google.com/g/wirid-android-testers">Join the group</a></p></div></li>
-    <li><div><strong>Become a tester.</strong> Open the Play testing link and tap "Become a tester".
-      <p><a class="btn" id="optin" href="https://play.google.com/apps/testing/my.wirid.app">Become a tester</a></p></div></li>
-    <li><div><strong>Install Wirid</strong> from the Play Store link on that page. It can take a few minutes after you join before Play lets you install.
-      <p><a class="btn" id="install" href="https://play.google.com/store/apps/details?id=my.wirid.app">Open Wirid on Play</a></p></div></li>
-    <li><div><strong>Open Wirid and turn on the counting service</strong> when it asks. It explains what it does first. It only hears your remote's buttons and never reads your screen.</div></li>
-  </ol>
-
-  <div class="card gold">
-    <p><strong>Already have the Wirid APK from Salihin?</strong> Keep your counts: open it → Settings → Advanced → <strong>Back up data</strong>, uninstall it, install from Play (steps above), then Settings → Advanced → <strong>Restore from backup</strong>.</p>
-  </div>
-
-  <h2 id="stay">Please stay in</h2>
-  <p>Google counts only testers who stay opted in for <strong>14 days in a row</strong>. Please keep Wirid installed, use it for your daily dhikr if you can, and don't leave the test before then. Leaving and joining again restarts your 14 days. The 14 days are done now, but please stay in until Wirid is public on Google Play.</p>
+  <h2 id="apk">Still using the old APK from Salihin?</h2>
+  <div class="card gold"><p>Keep your counts: in the old app open Settings → Advanced → <strong>Back up data</strong> and save the file outside the app. Check that the file is there, then uninstall the old app and install Wirid from Google Play. In the new app, open Settings → Backup &amp; data → <strong>Restore from backup</strong>.</p></div>
 
   <h2 id="feedback">Feedback</h2>
-  <p>Anything that feels wrong or confusing helps: a remote that doesn't work, prayer times for your zone, wording. You can reply in Play Store's feedback box (on Wirid's page, as a tester) or email <strong>salihin.utem@gmail.com</strong>. If your banking app complains about Wirid's counting service, please say which bank.</p>
+  <p>Still very welcome: <a href="mailto:salihin.utem@gmail.com">salihin.utem@gmail.com</a>. Your phone model and what you were doing help most.</p>
 
   <hr>
   <h2 id="ms">Bahasa Melayu</h2>
-  <p class="lead">Bantu uji Wirid, tasbih digital untuk Android yang berfungsi dengan remote Bluetooth. Google memerlukan sekurang-kurangnya 12 penguji selama 14 hari sebelum ia dibuka kepada semua. Terima kasih!</p>
-  <div class="card gold"><p><strong>Kemas kini, 1 Disember 2026:</strong> 12+ penguji selama 14 hari sudah dicapai, dan Wirid kini dalam semakan Google untuk dibuka kepada umum (kira-kira seminggu). <strong>Sila kekal sebagai penguji sehingga Wirid dibuka kepada umum.</strong> Penguji baharu masih dialu-alukan.</p></div>
-  <ol class="steps">
-    <li><div><strong>Sertai kumpulan penguji</strong> dengan akaun Google yang digunakan oleh Play Store anda.
-      <p><a class="btn" id="group-ms" href="https://groups.google.com/g/wirid-android-testers">Sertai kumpulan</a></p></div></li>
-    <li><div><strong>Jadi penguji.</strong> Buka pautan ujian Play dan tekan "Become a tester".
-      <p><a class="btn" id="optin-ms" href="https://play.google.com/apps/testing/my.wirid.app">Jadi penguji</a></p></div></li>
-    <li><div><strong>Pasang Wirid</strong> dari pautan Play Store di halaman itu. Mungkin perlu tunggu beberapa minit.
-      <p><a class="btn" id="install-ms" href="https://play.google.com/store/apps/details?id=my.wirid.app">Buka Wirid di Play</a></p></div></li>
-    <li><div><strong>Buka Wirid dan hidupkan perkhidmatan mengira</strong> apabila diminta. Ia hanya mendengar butang remote anda dan tidak membaca skrin.</div></li>
-  </ol>
-  <div class="card gold"><p><strong>Sudah ada APK Wirid?</strong> Buka → Settings → Advanced → <strong>Back up data</strong>, nyahpasang, pasang dari Play, kemudian Settings → Advanced → <strong>Restore from backup</strong>.</p></div>
-  <p><strong>Sila kekal 14 hari berturut-turut.</strong> Keluar dan masuk semula akan memulakan semula kiraan 14 hari anda. Maklum balas: kotak maklum balas Play Store atau <strong>salihin.utem@gmail.com</strong>.</p>
+  <p class="lead">Wirid kini dibuka kepada umum di Google Play Malaysia. Terima kasih kerana membantu mengujinya. Jazakumullahu khairan!</p>
+  <p><a class="btn" href="https://play.google.com/store/apps/details?id=my.wirid.app">Buka Wirid di Google Play</a></p>
+  <ul>
+    <li><strong>Kekalkan Wirid dalam telefon.</strong> Versi 1.0.0 akan tiba sebagai kemas kini biasa. Jangan nyahpasang, kerana kiraan anda akan terpadam.</li>
+    <li><strong>Terpulang kepada anda untuk keluar daripada ujian.</strong> Tempoh 14 hari sudah selesai. Jika anda mahu keluar, buat di halaman ujian Play dan kekalkan aplikasi dalam telefon.</li>
+    <li><strong>Tulis ulasan jika sudi.</strong> Selagi anda dalam ujian, komen anda di Play dihantar kepada saya secara peribadi. Untuk menulis ulasan umum, keluar daripada ujian dahulu. Tulislah pandangan anda yang sebenar.</li>
+    <li><strong>Kongsikan</strong> dengan keluarga dan rakan yang mungkin memerlukannya.</li>
+  </ul>
+  <div class="card gold"><p><strong>Masih guna APK lama daripada Salihin?</strong> Dalam aplikasi lama, buka Settings → Advanced → <strong>Back up data</strong> dan simpan fail itu di luar aplikasi. Pastikan fail itu ada, kemudian nyahpasang aplikasi lama dan pasang Wirid dari Google Play. Dalam aplikasi baharu, buka Tetapan → Sandaran &amp; data → <strong>Pulihkan daripada sandaran</strong>.</p></div>
+  <p>Maklum balas: <a href="mailto:salihin.utem@gmail.com">salihin.utem@gmail.com</a>.</p>
 
   <p class="muted" style="margin-top:40px"><a href="./">Back to Wirid</a> · <a href="privacy.html">Privacy</a></p>
 </main>
